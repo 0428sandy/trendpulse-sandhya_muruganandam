@@ -1,0 +1,929 @@
+[
+    {
+        "post_id": 47655408,
+        "title": "Show HN: I built a tiny LLM to demystify how language models work",
+        "category": "technology",
+        "score": 532,
+        "num_comments": 56,
+        "author": "armanified",
+        "collected_at": "2026-04-06 16:51:12"
+    },
+    {
+        "post_id": 47658146,
+        "title": "France pulls last gold held in US for $15B gain",
+        "category": "technology",
+        "score": 156,
+        "num_comments": 107,
+        "author": "teleforce",
+        "collected_at": "2026-04-06 16:51:14"
+    },
+    {
+        "post_id": 47652007,
+        "title": "Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",
+        "category": "technology",
+        "score": 105,
+        "num_comments": 8,
+        "author": "karimf",
+        "collected_at": "2026-04-06 16:51:21"
+    },
+    {
+        "post_id": 47655367,
+        "title": "Show HN: Gemma Gem \u2013 AI model embedded in a browser \u2013 no API keys, no cloud",
+        "category": "technology",
+        "score": 89,
+        "num_comments": 15,
+        "author": "ikessler",
+        "collected_at": "2026-04-06 16:51:26"
+    },
+    {
+        "post_id": 47651540,
+        "title": "Running Gemma 4 locally with LM Studio's new headless CLI and Claude Code",
+        "category": "technology",
+        "score": 287,
+        "num_comments": 71,
+        "author": "vbtechguy",
+        "collected_at": "2026-04-06 16:51:28"
+    },
+    {
+        "post_id": 47656981,
+        "title": "Drop, formerly Massdrop, ends most collaborations and rebrands under Corsair",
+        "category": "technology",
+        "score": 35,
+        "num_comments": 7,
+        "author": "stevebmark",
+        "collected_at": "2026-04-06 16:51:29"
+    },
+    {
+        "post_id": 47656335,
+        "title": "Does coding with LLMs mean more microservices?",
+        "category": "technology",
+        "score": 34,
+        "num_comments": 24,
+        "author": "jer0me",
+        "collected_at": "2026-04-06 16:51:31"
+    },
+    {
+        "post_id": 47655466,
+        "title": "Employers use your personal data to figure out the lowest salary you'll accept",
+        "category": "technology",
+        "score": 242,
+        "num_comments": 140,
+        "author": "thisislife2",
+        "collected_at": "2026-04-06 16:51:46"
+    },
+    {
+        "post_id": 47650312,
+        "title": "A tail-call interpreter in (nightly) Rust",
+        "category": "technology",
+        "score": 169,
+        "num_comments": 42,
+        "author": "g0xA52A2A",
+        "collected_at": "2026-04-06 16:51:47"
+    },
+    {
+        "post_id": 47648828,
+        "title": "Eight years of wanting, three months of building with AI",
+        "category": "technology",
+        "score": 800,
+        "num_comments": 246,
+        "author": "brilee",
+        "collected_at": "2026-04-06 16:51:48"
+    },
+    {
+        "post_id": 47656659,
+        "title": "Media scraper Gallery-dl is moving to Codeberg after receiving a DMCA notice",
+        "category": "technology",
+        "score": 157,
+        "num_comments": 48,
+        "author": "MoltenMonster",
+        "collected_at": "2026-04-06 16:51:52"
+    },
+    {
+        "post_id": 47649742,
+        "title": "Nanocode: The best Claude Code that $200 can buy in pure JAX on TPUs",
+        "category": "technology",
+        "score": 190,
+        "num_comments": 26,
+        "author": "desideratum",
+        "collected_at": "2026-04-06 16:51:54"
+    },
+    {
+        "post_id": 47658388,
+        "title": "NIMBY Rails",
+        "category": "technology",
+        "score": 18,
+        "num_comments": 2,
+        "author": "altilunium",
+        "collected_at": "2026-04-06 16:52:01"
+    },
+    {
+        "post_id": 47640728,
+        "title": "Show HN: A game where you build a GPU",
+        "category": "technology",
+        "score": 917,
+        "num_comments": 178,
+        "author": "Jaso1024",
+        "collected_at": "2026-04-06 16:52:11"
+    },
+    {
+        "post_id": 47655058,
+        "title": "OpenAI's fall from grace as investors race to Anthropic",
+        "category": "technology",
+        "score": 169,
+        "num_comments": 107,
+        "author": "1vuio0pswjnm7",
+        "collected_at": "2026-04-06 16:52:17"
+    },
+    {
+        "post_id": 47652549,
+        "title": "Iran's IRGC Publishes Satellite Imagery of OpenAI's $30B Stargate Datacenter",
+        "category": "technology",
+        "score": 51,
+        "num_comments": 15,
+        "author": "alvivanco",
+        "collected_at": "2026-04-06 16:52:18"
+    },
+    {
+        "post_id": 47651479,
+        "title": "From birds to brains: My path to the fusiform face area (2024)",
+        "category": "technology",
+        "score": 36,
+        "num_comments": 0,
+        "author": "everbody",
+        "collected_at": "2026-04-06 16:52:24"
+    },
+    {
+        "post_id": 47640380,
+        "title": "Apple approves driver that lets Nvidia eGPUs work with Arm Macs",
+        "category": "technology",
+        "score": 505,
+        "num_comments": 232,
+        "author": "naves",
+        "collected_at": "2026-04-06 16:52:28"
+    },
+    {
+        "post_id": 47633396,
+        "title": "Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw",
+        "category": "technology",
+        "score": 1078,
+        "num_comments": 818,
+        "author": "firloop",
+        "collected_at": "2026-04-06 16:52:38"
+    },
+    {
+        "post_id": 47657198,
+        "title": "Scientists found a protein that drives brain aging \u2013 and how to stop it",
+        "category": "technology",
+        "score": 14,
+        "num_comments": 5,
+        "author": "mikhael",
+        "collected_at": "2026-04-06 16:52:39"
+    },
+    {
+        "post_id": 47637757,
+        "title": "Embarrassingly simple self-distillation improves code generation",
+        "category": "technology",
+        "score": 643,
+        "num_comments": 195,
+        "author": "Anon84",
+        "collected_at": "2026-04-06 16:52:42"
+    },
+    {
+        "post_id": 47657652,
+        "title": "China fell for a lobster: What an AI assistant tells us about Beijing's ambition",
+        "category": "technology",
+        "score": 12,
+        "num_comments": 0,
+        "author": "tmoravec",
+        "collected_at": "2026-04-06 16:52:44"
+    },
+    {
+        "post_id": 47655480,
+        "title": "Make Humans Analog Again",
+        "category": "technology",
+        "score": 6,
+        "num_comments": 0,
+        "author": "muunbo",
+        "collected_at": "2026-04-06 16:52:46"
+    },
+    {
+        "post_id": 47655155,
+        "title": "'Cognitive Surrender' Is a New and Useful Term for How AI Melts Brains",
+        "category": "technology",
+        "score": 40,
+        "num_comments": 9,
+        "author": "mikhael",
+        "collected_at": "2026-04-06 16:52:47"
+    },
+    {
+        "post_id": 47636765,
+        "title": "Endian wars and anti-portability: this again?",
+        "category": "technology",
+        "score": 44,
+        "num_comments": 52,
+        "author": "awilfox",
+        "collected_at": "2026-04-06 16:52:49"
+    },
+    {
+        "post_id": 47647788,
+        "title": "The threat is comfortable drift toward not understanding what you're doing",
+        "category": "worldnews",
+        "score": 881,
+        "num_comments": 580,
+        "author": "zaikunzhang",
+        "collected_at": "2026-04-06 16:53:41"
+    },
+    {
+        "post_id": 47636765,
+        "title": "Endian wars and anti-portability: this again?",
+        "category": "worldnews",
+        "score": 44,
+        "num_comments": 52,
+        "author": "awilfox",
+        "collected_at": "2026-04-06 16:54:33"
+    },
+    {
+        "post_id": 47656682,
+        "title": "Winners of the 2026 Kokuyo Design Awards",
+        "category": "worldnews",
+        "score": 49,
+        "num_comments": 15,
+        "author": "zdw",
+        "collected_at": "2026-04-06 16:55:02"
+    },
+    {
+        "post_id": 47653036,
+        "title": "Satellite firm Planet Labs to indefinitely withold Iran war imagery",
+        "category": "worldnews",
+        "score": 38,
+        "num_comments": 12,
+        "author": "anigbrowl",
+        "collected_at": "2026-04-06 16:55:17"
+    },
+    {
+        "post_id": 47645817,
+        "title": "How Pope Leo is pushing back on divine justification of war",
+        "category": "worldnews",
+        "score": 73,
+        "num_comments": 40,
+        "author": "1659447091",
+        "collected_at": "2026-04-06 16:56:47"
+    },
+    {
+        "post_id": 47596739,
+        "title": "Mercor says it was hit by cyberattack tied to compromise LiteLLM",
+        "category": "worldnews",
+        "score": 151,
+        "num_comments": 45,
+        "author": "jackson-mcd",
+        "collected_at": "2026-04-06 16:56:57"
+    },
+    {
+        "post_id": 47615002,
+        "title": "Qwen3.6-Plus: Towards real world agents",
+        "category": "worldnews",
+        "score": 589,
+        "num_comments": 207,
+        "author": "pretext",
+        "collected_at": "2026-04-06 16:56:59"
+    },
+    {
+        "post_id": 47649904,
+        "title": "Will there still be professional software developers?",
+        "category": "worldnews",
+        "score": 4,
+        "num_comments": 1,
+        "author": "gradys",
+        "collected_at": "2026-04-06 16:57:40"
+    },
+    {
+        "post_id": 47650273,
+        "title": "Meta, Google under attack as court cases bypass 30-year-old legal shield",
+        "category": "worldnews",
+        "score": 17,
+        "num_comments": 9,
+        "author": "1vuio0pswjnm7",
+        "collected_at": "2026-04-06 16:57:45"
+    },
+    {
+        "post_id": 47627419,
+        "title": "The Axios supply chain attack used individually targeted social engineering",
+        "category": "worldnews",
+        "score": 47,
+        "num_comments": 11,
+        "author": "cmitsakis",
+        "collected_at": "2026-04-06 16:58:22"
+    },
+    {
+        "post_id": 47625311,
+        "title": "Bun: cgroup-aware AvailableParallelism / HardwareConcurrency on Linux",
+        "category": "worldnews",
+        "score": 45,
+        "num_comments": 24,
+        "author": "tosh",
+        "collected_at": "2026-04-06 16:58:54"
+    },
+    {
+        "post_id": 47651140,
+        "title": "Ask HN: Where are all the disruptive software that AI promised?",
+        "category": "worldnews",
+        "score": 16,
+        "num_comments": 13,
+        "author": "p-o",
+        "collected_at": "2026-04-06 16:59:00"
+    },
+    {
+        "post_id": 47653816,
+        "title": "UK intelligence censored report on global warming and homeland security",
+        "category": "worldnews",
+        "score": 93,
+        "num_comments": 53,
+        "author": "ewidar",
+        "collected_at": "2026-04-06 16:59:17"
+    },
+    {
+        "post_id": 47644934,
+        "title": "Delve claiming that whistleblower was part of a \"targeted cyberattack\"",
+        "category": "worldnews",
+        "score": 6,
+        "num_comments": 2,
+        "author": "rrvsh",
+        "collected_at": "2026-04-06 16:59:20"
+    },
+    {
+        "post_id": 47657396,
+        "title": "US-Iran war explained by Chinese AI animation: Legend of the Valley of Gold [video]",
+        "category": "worldnews",
+        "score": 5,
+        "num_comments": 0,
+        "author": "Eridanus2",
+        "collected_at": "2026-04-06 17:00:04"
+    },
+    {
+        "post_id": 47624317,
+        "title": "New Rowhammer attacks give complete control of machines running Nvidia GPUs",
+        "category": "worldnews",
+        "score": 132,
+        "num_comments": 10,
+        "author": "01-_-",
+        "collected_at": "2026-04-06 17:00:21"
+    },
+    {
+        "post_id": 47648102,
+        "title": "Every dependency you add is a supply chain attack waiting to happen",
+        "category": "worldnews",
+        "score": 8,
+        "num_comments": 0,
+        "author": "birdculture",
+        "collected_at": "2026-04-06 17:00:33"
+    },
+    {
+        "post_id": 47617217,
+        "title": "Show HN: I tested 15 free AI models at building real software on a $25/year VPS",
+        "category": "worldnews",
+        "score": 36,
+        "num_comments": 7,
+        "author": "j0rg3",
+        "collected_at": "2026-04-06 17:00:45"
+    },
+    {
+        "post_id": 47618221,
+        "title": "The Australian government has announced gambling advertising reforms",
+        "category": "worldnews",
+        "score": 133,
+        "num_comments": 101,
+        "author": "gostsamo",
+        "collected_at": "2026-04-06 17:01:02"
+    },
+    {
+        "post_id": 47651502,
+        "title": "The Therac-25 software radiation disaster",
+        "category": "worldnews",
+        "score": 7,
+        "num_comments": 2,
+        "author": "bithavoc",
+        "collected_at": "2026-04-06 17:01:12"
+    },
+    {
+        "post_id": 47650022,
+        "title": "Banray.eu: Raising awareness of the terrible idea that is always-on AI glasses",
+        "category": "worldnews",
+        "score": 35,
+        "num_comments": 19,
+        "author": "ChrisArchitect",
+        "collected_at": "2026-04-06 17:01:14"
+    },
+    {
+        "post_id": 47616157,
+        "title": "Software never had a soul",
+        "category": "worldnews",
+        "score": 20,
+        "num_comments": 17,
+        "author": "firloop",
+        "collected_at": "2026-04-06 17:01:17"
+    },
+    {
+        "post_id": 47638085,
+        "title": "I attacked myself with Google Spreadsheets (2012)",
+        "category": "worldnews",
+        "score": 3,
+        "num_comments": 1,
+        "author": "downbad_",
+        "collected_at": "2026-04-06 17:02:00"
+    },
+    {
+        "post_id": 47633734,
+        "title": "ENiGMA\u00bd BBS Software",
+        "category": "worldnews",
+        "score": 10,
+        "num_comments": 1,
+        "author": "NuSkooler",
+        "collected_at": "2026-04-06 17:02:16"
+    },
+    {
+        "post_id": 47645696,
+        "title": "Towards end-to-end automation of AI research",
+        "category": "worldnews",
+        "score": 6,
+        "num_comments": 0,
+        "author": "hardmaru",
+        "collected_at": "2026-04-06 17:03:05"
+    },
+    {
+        "post_id": 47656501,
+        "title": "The 1987 game \u201cThe Last Ninja\u201d was 40 kilobytes",
+        "category": "sports",
+        "score": 141,
+        "num_comments": 91,
+        "author": "keepamovin",
+        "collected_at": "2026-04-06 17:03:16"
+    },
+    {
+        "post_id": 47637377,
+        "title": "L\u00d6VE: 2D Game Framework for Lua",
+        "category": "sports",
+        "score": 318,
+        "num_comments": 148,
+        "author": "cl3misch",
+        "collected_at": "2026-04-06 17:03:17"
+    },
+    {
+        "post_id": 47640728,
+        "title": "Show HN: A game where you build a GPU",
+        "category": "sports",
+        "score": 917,
+        "num_comments": 178,
+        "author": "Jaso1024",
+        "collected_at": "2026-04-06 17:03:58"
+    },
+    {
+        "post_id": 47639727,
+        "title": "When legal sports betting surges, so do Americans' financial problems",
+        "category": "sports",
+        "score": 218,
+        "num_comments": 143,
+        "author": "pseudolus",
+        "collected_at": "2026-04-06 17:05:42"
+    },
+    {
+        "post_id": 47644726,
+        "title": "Power-washing, pool-cleaning and mowing \u2013 playing games about mundane jobs",
+        "category": "sports",
+        "score": 24,
+        "num_comments": 4,
+        "author": "andsoitis",
+        "collected_at": "2026-04-06 17:05:51"
+    },
+    {
+        "post_id": 47609564,
+        "title": "Steam on Linux Use Skyrocketed Above 5% in March",
+        "category": "sports",
+        "score": 781,
+        "num_comments": 365,
+        "author": "hkmaxpro",
+        "collected_at": "2026-04-06 17:06:37"
+    },
+    {
+        "post_id": 47633676,
+        "title": "Extra usage credit for Pro, Max, and Team plans",
+        "category": "sports",
+        "score": 64,
+        "num_comments": 61,
+        "author": "angst",
+        "collected_at": "2026-04-06 17:06:42"
+    },
+    {
+        "post_id": 47641615,
+        "title": "Sopwith \u2013 1984 Game (2000)",
+        "category": "sports",
+        "score": 97,
+        "num_comments": 42,
+        "author": "elvis70",
+        "collected_at": "2026-04-06 17:06:43"
+    },
+    {
+        "post_id": 47650234,
+        "title": "Panorama \u2013 AI that finds your team's workflows and hidden structures",
+        "category": "sports",
+        "score": 6,
+        "num_comments": 0,
+        "author": "bryantwolf",
+        "collected_at": "2026-04-06 17:06:54"
+    },
+    {
+        "post_id": 47651019,
+        "title": "PS3 emulator makes Cell CPU breakthrough that improves performance in all games",
+        "category": "sports",
+        "score": 8,
+        "num_comments": 0,
+        "author": "gloxkiqcza",
+        "collected_at": "2026-04-06 17:09:30"
+    },
+    {
+        "post_id": 47642552,
+        "title": "Nandgame \u2013 Build a Computer from Scratch",
+        "category": "sports",
+        "score": 7,
+        "num_comments": 0,
+        "author": "Vortigaunt",
+        "collected_at": "2026-04-06 17:10:00"
+    },
+    {
+        "post_id": 47623053,
+        "title": "Show HN: Minimal Brain Teaser Web Game (Handcrafted, No AI)",
+        "category": "sports",
+        "score": 25,
+        "num_comments": 14,
+        "author": "arttaboi",
+        "collected_at": "2026-04-06 17:10:30"
+    },
+    {
+        "post_id": 47632901,
+        "title": "Sandbox Strategy Game for AI",
+        "category": "sports",
+        "score": 6,
+        "num_comments": 0,
+        "author": "Stefan_Golas",
+        "collected_at": "2026-04-06 17:11:22"
+    },
+    {
+        "post_id": 47602986,
+        "title": "Show HN: Real-time dashboard for Claude Code agent teams",
+        "category": "sports",
+        "score": 76,
+        "num_comments": 28,
+        "author": "simple10",
+        "collected_at": "2026-04-06 17:11:48"
+    },
+    {
+        "post_id": 47656303,
+        "title": "Case study: recovery of a corrupted 12 TB multi-device pool",
+        "category": "science",
+        "score": 72,
+        "num_comments": 32,
+        "author": "salt4034",
+        "collected_at": "2026-04-06 17:13:15"
+    },
+    {
+        "post_id": 47650502,
+        "title": "Computational Physics (2nd Edition) (2025)",
+        "category": "science",
+        "score": 147,
+        "num_comments": 20,
+        "author": "teleforce",
+        "collected_at": "2026-04-06 17:13:23"
+    },
+    {
+        "post_id": 47648404,
+        "title": "My Google Workspace account suspension",
+        "category": "science",
+        "score": 353,
+        "num_comments": 208,
+        "author": "zenincognito",
+        "collected_at": "2026-04-06 17:14:07"
+    },
+    {
+        "post_id": 47629485,
+        "title": "A case study in testing with 100+ Claude agents in parallel",
+        "category": "science",
+        "score": 63,
+        "num_comments": 50,
+        "author": "thejash",
+        "collected_at": "2026-04-06 17:14:56"
+    },
+    {
+        "post_id": 47611993,
+        "title": "VR Realizes the Cyberspace Metaphor",
+        "category": "science",
+        "score": 17,
+        "num_comments": 17,
+        "author": "dryadin",
+        "collected_at": "2026-04-06 17:15:55"
+    },
+    {
+        "post_id": 47648226,
+        "title": "SpaceX and OpenAI: The Mega IPO Grift [video]",
+        "category": "science",
+        "score": 26,
+        "num_comments": 10,
+        "author": "throw0101c",
+        "collected_at": "2026-04-06 17:17:35"
+    },
+    {
+        "post_id": 47604155,
+        "title": "SpaceX files to go public",
+        "category": "science",
+        "score": 398,
+        "num_comments": 576,
+        "author": "nutjob2",
+        "collected_at": "2026-04-06 17:17:48"
+    },
+    {
+        "post_id": 47632504,
+        "title": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds",
+        "category": "science",
+        "score": 98,
+        "num_comments": 42,
+        "author": "Bender",
+        "collected_at": "2026-04-06 17:19:43"
+    },
+    {
+        "post_id": 47656678,
+        "title": "Musk asks SpaceX IPO banks to buy Grok AI subscriptions, NYT reports",
+        "category": "science",
+        "score": 8,
+        "num_comments": 0,
+        "author": "1vuio0pswjnm7",
+        "collected_at": "2026-04-06 17:20:31"
+    },
+    {
+        "post_id": 47607394,
+        "title": "SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025)",
+        "category": "science",
+        "score": 40,
+        "num_comments": 6,
+        "author": "ruevs",
+        "collected_at": "2026-04-06 17:21:28"
+    },
+    {
+        "post_id": 47645926,
+        "title": "The Spaceballs sequel will be released in April next year",
+        "category": "science",
+        "score": 8,
+        "num_comments": 1,
+        "author": "WaitWaitWha",
+        "collected_at": "2026-04-06 17:22:27"
+    },
+    {
+        "post_id": 47645240,
+        "title": "SpaceX Pushes Back Crucial Starship Test Launch",
+        "category": "science",
+        "score": 14,
+        "num_comments": 10,
+        "author": "bookmtn",
+        "collected_at": "2026-04-06 17:22:57"
+    },
+    {
+        "post_id": 47654226,
+        "title": "Trump proposes steep cut to NASA budget as astronauts head for the Moon",
+        "category": "science",
+        "score": 8,
+        "num_comments": 0,
+        "author": "rbanffy",
+        "collected_at": "2026-04-06 17:24:15"
+    },
+    {
+        "post_id": 47645696,
+        "title": "Towards end-to-end automation of AI research",
+        "category": "science",
+        "score": 6,
+        "num_comments": 0,
+        "author": "hardmaru",
+        "collected_at": "2026-04-06 17:24:43"
+    },
+    {
+        "post_id": 47655408,
+        "title": "Show HN: I built a tiny LLM to demystify how language models work",
+        "category": "entertainment",
+        "score": 556,
+        "num_comments": 68,
+        "author": "armanified",
+        "collected_at": "2026-04-06 17:25:40"
+    },
+    {
+        "post_id": 47656501,
+        "title": "The 1987 game \u201cThe Last Ninja\u201d was 40 kilobytes",
+        "category": "entertainment",
+        "score": 144,
+        "num_comments": 94,
+        "author": "keepamovin",
+        "collected_at": "2026-04-06 17:25:46"
+    },
+    {
+        "post_id": 47637377,
+        "title": "L\u00d6VE: 2D Game Framework for Lua",
+        "category": "entertainment",
+        "score": 320,
+        "num_comments": 150,
+        "author": "cl3misch",
+        "collected_at": "2026-04-06 17:25:47"
+    },
+    {
+        "post_id": 47652007,
+        "title": "Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",
+        "category": "entertainment",
+        "score": 118,
+        "num_comments": 8,
+        "author": "karimf",
+        "collected_at": "2026-04-06 17:25:49"
+    },
+    {
+        "post_id": 47655392,
+        "title": "Show HN: I made a YouTube search form with advanced filters",
+        "category": "entertainment",
+        "score": 251,
+        "num_comments": 148,
+        "author": "nevernothing",
+        "collected_at": "2026-04-06 17:25:50"
+    },
+    {
+        "post_id": 47655367,
+        "title": "Show HN: Gemma Gem \u2013 AI model embedded in a browser \u2013 no API keys, no cloud",
+        "category": "entertainment",
+        "score": 95,
+        "num_comments": 16,
+        "author": "ikessler",
+        "collected_at": "2026-04-06 17:25:53"
+    },
+    {
+        "post_id": 47652322,
+        "title": "Music for Programming",
+        "category": "entertainment",
+        "score": 221,
+        "num_comments": 95,
+        "author": "merusame",
+        "collected_at": "2026-04-06 17:26:01"
+    },
+    {
+        "post_id": 47655268,
+        "title": "Show HN: Modo \u2013 I built an open-source alternative to Kiro, Cursor, and Windsurf",
+        "category": "entertainment",
+        "score": 62,
+        "num_comments": 15,
+        "author": "mohshomis",
+        "collected_at": "2026-04-06 17:26:04"
+    },
+    {
+        "post_id": 47640728,
+        "title": "Show HN: A game where you build a GPU",
+        "category": "entertainment",
+        "score": 919,
+        "num_comments": 178,
+        "author": "Jaso1024",
+        "collected_at": "2026-04-06 17:26:26"
+    },
+    {
+        "post_id": 47646504,
+        "title": "Show HN: OsintRadar \u2013 Curated directory for osint tools",
+        "category": "entertainment",
+        "score": 72,
+        "num_comments": 7,
+        "author": "lexalizer",
+        "collected_at": "2026-04-06 17:26:40"
+    },
+    {
+        "post_id": 47642601,
+        "title": "Show HN: M. C. Escher spiral in WebGL inspired by 3Blue1Brown",
+        "category": "entertainment",
+        "score": 165,
+        "num_comments": 28,
+        "author": "laszlokorte",
+        "collected_at": "2026-04-06 17:26:43"
+    },
+    {
+        "post_id": 47645025,
+        "title": "Show HN: Contrapunk \u2013 Real-time counterpoint harmony from guitar input",
+        "category": "entertainment",
+        "score": 112,
+        "num_comments": 49,
+        "author": "waveywaves",
+        "collected_at": "2026-04-06 17:26:44"
+    },
+    {
+        "post_id": 47645432,
+        "title": "Introduction to Computer Music (2009) [pdf]",
+        "category": "entertainment",
+        "score": 225,
+        "num_comments": 78,
+        "author": "luu",
+        "collected_at": "2026-04-06 17:27:05"
+    },
+    {
+        "post_id": 47653471,
+        "title": "Musician says AI company is cloning her music, filing claims against her",
+        "category": "entertainment",
+        "score": 112,
+        "num_comments": 19,
+        "author": "lando2319",
+        "collected_at": "2026-04-06 17:27:17"
+    },
+    {
+        "post_id": 47613118,
+        "title": "Show HN: I built a small app for FSI German Course",
+        "category": "entertainment",
+        "score": 51,
+        "num_comments": 15,
+        "author": "syedmsawaid",
+        "collected_at": "2026-04-06 17:27:18"
+    },
+    {
+        "post_id": 47656682,
+        "title": "Winners of the 2026 Kokuyo Design Awards",
+        "category": "entertainment",
+        "score": 49,
+        "num_comments": 15,
+        "author": "zdw",
+        "collected_at": "2026-04-06 17:27:23"
+    },
+    {
+        "post_id": 47655078,
+        "title": "Show HN: Mdarena \u2013 Benchmark your Claude.md against your own PRs",
+        "category": "entertainment",
+        "score": 20,
+        "num_comments": 3,
+        "author": "hudsongr",
+        "collected_at": "2026-04-06 17:27:27"
+    },
+    {
+        "post_id": 47625952,
+        "title": "Show HN: I built a frontpage for personal blogs",
+        "category": "entertainment",
+        "score": 769,
+        "num_comments": 194,
+        "author": "ramkarthikk",
+        "collected_at": "2026-04-06 17:27:49"
+    },
+    {
+        "post_id": 47639303,
+        "title": "Show HN: I made open source, zero power PCB hackathon badges",
+        "category": "entertainment",
+        "score": 154,
+        "num_comments": 17,
+        "author": "kaipereira",
+        "collected_at": "2026-04-06 17:27:51"
+    },
+    {
+        "post_id": 47639779,
+        "title": "Show HN: sllm \u2013 Split a GPU node with other developers, unlimited tokens",
+        "category": "entertainment",
+        "score": 181,
+        "num_comments": 89,
+        "author": "jrandolf",
+        "collected_at": "2026-04-06 17:27:54"
+    },
+    {
+        "post_id": 47624645,
+        "title": "Show HN: Apfel \u2013 The free AI already on your Mac",
+        "category": "entertainment",
+        "score": 729,
+        "num_comments": 151,
+        "author": "franze",
+        "collected_at": "2026-04-06 17:28:00"
+    },
+    {
+        "post_id": 47644726,
+        "title": "Power-washing, pool-cleaning and mowing \u2013 playing games about mundane jobs",
+        "category": "entertainment",
+        "score": 24,
+        "num_comments": 4,
+        "author": "andsoitis",
+        "collected_at": "2026-04-06 17:28:27"
+    },
+    {
+        "post_id": 47639567,
+        "title": "Show HN: TurboQuant-WASM \u2013 Google's vector quantization in the browser",
+        "category": "entertainment",
+        "score": 162,
+        "num_comments": 6,
+        "author": "teamchong",
+        "collected_at": "2026-04-06 17:28:48"
+    },
+    {
+        "post_id": 47633947,
+        "title": "The FAA\u2019s flight restriction for drones is an attempt to criminalize filming ICE",
+        "category": "entertainment",
+        "score": 546,
+        "num_comments": 181,
+        "author": "detaro",
+        "collected_at": "2026-04-06 17:29:31"
+    },
+    {
+        "post_id": 47650894,
+        "title": "Show HN: Gecit \u2013 DPI bypass using eBPF sock_ops, no proxy or VPN",
+        "category": "entertainment",
+        "score": 8,
+        "num_comments": 1,
+        "author": "boratanrikulu",
+        "collected_at": "2026-04-06 17:29:35"
+    }
+]
